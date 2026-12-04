@@ -1,6 +1,6 @@
 'use strict';
 const $=id=>document.getElementById(id);
-let members=[],meta={},limit=12,ready=false;
+let members=[],meta={},limit=12,ready=false,contacts=null,pinIndex=null;
 const norm=s=>String(s??'').normalize('NFKC').toLocaleLowerCase().replace(/[^\p{L}\p{N}\p{M}]+/gu,' ').trim();
 function option(select,val,label=val){const o=document.createElement('option');o.value=val;o.textContent=label;select.append(o)}
 function element(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n}
@@ -18,10 +18,15 @@ function render(){
  }
  $('more').hidden=list.length<=limit;$('reset').disabled=!filters();
 }
+function memberKey(m){return [m.house,m.state,m.constituency||'',m.name].map(norm).join('|')}
 function openMember(m){
  $('memberName').textContent=m.name;$('memberMeta').textContent=[m.constituency,m.state,m.party,m.house==='LS'?'Lok Sabha':'Rajya Sabha'].filter(Boolean).join(' · ');
  $('source').href='https://sansad.in/'+m.house.toLowerCase()+'/members';$('contactLinks').replaceChildren();
- const draft=element('a','primary','Prepare a letter');draft.href='./draft.html?'+new URLSearchParams({member:m.name,house:m.house,state:m.state,constituency:m.constituency||''});$('contactLinks').append(draft,element('p','muted','No email address is supplied in the directory. Use the official source to check the recipient.'));
+ const entry=contacts?.records?.find(r=>r.key===memberKey(m));
+ const params={member:m.name,house:m.house,state:m.state,constituency:m.constituency||''};
+ if(entry?.emails?.length){$('contactLinks').append(element('h3','','Publicly listed contact emails'));for(const email of entry.emails){const p=element('p','',''),a=element('a','',email);a.href='./draft.html?'+new URLSearchParams({...params,email});p.append(a);$('contactLinks').append(p)}$('contactLinks').append(element('p','muted','Listed by Digital Sansad; retrieved '+entry.retrieved_on+'. Mailbox activity is not verified.'))}
+ else $('contactLinks').append(element('p','muted','Contact address not yet retrieved or matched. Check the official directory; this does not mean the MP has no email.'));
+ const draft=element('a','primary','Prepare a letter');draft.href='./draft.html?'+new URLSearchParams(params);$('contactLinks').append(draft);
  $('contact').showModal();
 }
 $('close').onclick=()=>$('contact').close();
@@ -35,3 +40,6 @@ fetch('./data/members.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw Error('D
  $('dataStatus').textContent='Source imported '+(meta.updated||'unknown date')+'. '+(meta.membership_independently_verified?'Independent verification reported by upstream.':'Membership not independently verified.')+' Confirm current details with Parliament.';
  ready=true;render();
 }).catch(()=>{$('status').textContent='Directory unavailable. Use the official links below.'});
+
+fetch('./data/contacts.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(d=>{if(d.upstream_commit===meta.upstream_commit)contacts=d;else if(!ready){const wait=()=>{if(ready&&d.upstream_commit===meta.upstream_commit)contacts=d;else if(!ready)setTimeout(wait,100)};wait()}}).catch(()=>{});
+$('pinForm').addEventListener('submit',async e=>{e.preventDefault();const pin=$('pin').value.trim();if(!/^[1-9][0-9]{5}$/.test(pin))return;$('pinResults').replaceChildren();$('pinStatus').textContent='Checking available boundary data…';try{if(!pinIndex){const r=await fetch('./data/pincode-index.json');if(!r.ok)throw Error();pinIndex=await r.json()}const p=pinIndex.pins[pin];if(!p?.matches?.length){$('pinStatus').textContent='No validated mapping for this PIN.';return} $('pinStatus').textContent='Possible constituencies (approximate area overlap, not electoral eligibility).';for(const match of p.matches){const s=pinIndex.seats[match.id];if(!s)continue;const b=element('button','',s.name+' · '+s.state+' · '+(match.fraction*100).toFixed(1)+'% area overlap');b.type='button';b.onclick=()=>{$('query').value=s.name;$('state').value=[...$('state').options].some(o=>o.value===s.state)?s.state:'';$('house').value='LS';$('party').value='';limit=12;render()};$('pinResults').append(b)}}catch{$('pinStatus').textContent='PIN-to-constituency data is not published yet. Use the official electoral lookup: ';const a=element('a','','Election Commission of India');a.href='https://electoralsearch.eci.gov.in/';$('pinStatus').append(a)}});
