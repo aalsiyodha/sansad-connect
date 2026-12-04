@@ -1,7 +1,11 @@
 # SansadConnect roadmap
 
-v0.2: pinned, checksum-validated Sansad Data sync.
-v0.3: mobile-first homepage, search and accessible representative-to-letter journey.
-Next: simplify drafting; verify official contact paths; historical topic search with source dates and document links; evidence-assisted correspondence; verified committee and geography features only after upstream support.
+| Feature | Status |
+|---|---|
+| Pinned upstream roster | Validated live sync on 2026-12-04 |
+| Mobile-first search and drafting | Implemented |
+| Public contact retrieval | Collector and tests committed; live directory coverage pending |
+| PIN lookup UI | Implemented; validated upstream index not published |
+| Topic search and evidence-assisted correspondence | Planned |
 
-No paid backend, required account, ads, rankings, automated messages or unsupported identity attribution. Keep static last-good snapshots. Weekly Monday 06:23 UTC sync. A successful sync does not certify membership. Validate actual deployed pages before claiming release.
+Weekly roster sync Monday 06:23 UTC; contact collection Monday 08:23 UTC. No paid backend, accounts, ads, rankings or automated messages. Keep contact and roster revision provenance; do not infer emails or postal constituencies. See data-policy.md.
