@@ -1,5 +1,7036 @@
 {
   "complete": false,
-  "updated": null,
-  "members": []
+  "updated": "2026-12-03",
+  "source": "RTI Wiki — righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
+  "members": [
+    {
+      "name": "Adv Dean Kuriakose",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Idukki",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Adv Gowaal Kagada Padavi",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Nandurbar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Adv K. Francis George",
+      "state": "Kerala",
+      "party": "KEC",
+      "house": "LS",
+      "constituency": "Kottayam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Adv Priya Saroj",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Machhlishahr",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Adv. Adoor Prakash",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Attingal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Adv. Chandra Shekhar",
+      "state": "Uttar Pradesh",
+      "party": "ASP (KR)",
+      "house": "LS",
+      "constituency": "Nagina",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Chh. Udayanraje Pratapsinha Maharaj Bhonsle",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Satara",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Com. Selvaraj V",
+      "state": "Tamil Nadu",
+      "party": "CPI",
+      "house": "LS",
+      "constituency": "Nagapattinam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Alok Kumar Suman",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Gopalganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Amar Singh",
+      "state": "Punjab",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Fatehgarh Sahib",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Amol Ramsing Kolhe",
+      "state": "Maharashtra",
+      "party": "NCPSP",
+      "house": "LS",
+      "constituency": "Shirur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Anand Kumar",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bahraich",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Bachhav Shobha Dinesh",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Dhule",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Bhola Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bulandshahr",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Byreddy Shabari",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Nandyal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. C M Ramesh",
+      "state": "Andhra Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Anakapalle",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. C N Manjunath",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bangalore Rural",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Chandra Sekhar Pemmasani",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Guntur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. D Ravi Kumar",
+      "state": "Tamil Nadu",
+      "party": "VCK",
+      "house": "LS",
+      "constituency": "Viluppuram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. D. Purandeswari",
+      "state": "Andhra Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Rajahmundry",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Dharamvira Gandhi",
+      "state": "Punjab",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Patiala",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Faggan Singh Kulaste",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mandla",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Ganapathy Rajkumar P",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Coimbatore",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Gumma Thanuja Rani",
+      "state": "Andhra Pradesh",
+      "party": "YSR Congress Party",
+      "house": "LS",
+      "constituency": "Araku",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Hemang Joshi",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Vadodara",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Hemant Vishnu Savara",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Palghar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Indra Hang Subba",
+      "state": "Sikkim",
+      "party": "SKM",
+      "house": "LS",
+      "constituency": "Sikkim",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Jayanta Kumar Roy",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jalpaiguri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Jitendra Singh",
+      "state": "Jammu and Kashmir",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Udhampur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. K Sudhakar",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Chikkballapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Kadiyam Kavya",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Warangal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Kakoli Ghosh Dastidar",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Barasat",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Kalanidhi Veeraswamy",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Chennai North",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Kalyan Vaijinathrao Kale",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Jalna",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Kirsan Namdeo",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Gadchiroli-Chimur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Lata Wankhede",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Sagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. M K Vishnu Prasad",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Cuddalore",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. M P Abdussamad Samadani",
+      "state": "Kerala",
+      "party": "IUML",
+      "house": "LS",
+      "constituency": "Ponnani",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Mahesh Sharma",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Gautam Buddha Nagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Mallu Ravi",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Nagarkurnool",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Manna Lal Rawat",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Udaipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Mansukh Mandaviya",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Porbandar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Mohammad Jawed",
+      "state": "Bihar",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Kishanganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Nishikant Dubey",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Godda",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Prabha Mallikarjun",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Davanagere",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Pradeep Kumar Panigrahy",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Berhampur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Prashant Yadaorao Padole",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Bhandara-Gondiya",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Rabindra Narayan Behera",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jajpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Raj Bhushan Choudhary",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Muzaffarpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Raj Kumar Chabbewal",
+      "state": "Punjab",
+      "party": "AAP",
+      "house": "LS",
+      "constituency": "Hoshiarpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Rajeev Bharadwaj",
+      "state": "Himachal Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kangra",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Rajesh Mishra",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Sidhi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Rajkumar Sangwan",
+      "state": "Uttar Pradesh",
+      "party": "RLD",
+      "house": "LS",
+      "constituency": "Baghpat",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Rani Srikumar",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Tenkasi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sambit Patra",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Puri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sanjay Jaiswal",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Paschim Champaran",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sharmila Sarkar",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Bardhaman Purba",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Shashi Tharoor",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Thiruvananthapuram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Shiv Pal Singh Patel",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Pratapgarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Shivaji Bandappa Kalge",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Latur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Shrikant Eknath Shinde",
+      "state": "Maharashtra",
+      "party": "SS",
+      "house": "LS",
+      "constituency": "Kalyan",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sukanta Majumdar",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Balurghat",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Swami Sachidanand Hari Sakshi",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Unnao",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. T Sumathy Alias Thamizhachi Thangapandian",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Chennai South",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Thirumaavalavan Tholkappiyan",
+      "state": "Tamil Nadu",
+      "party": "VCK",
+      "house": "LS",
+      "constituency": "Chidambaram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Vinod Kumar Bind",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bhadohi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Virendra Kumar",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Tikamgarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Km. Priyanka Satish Jarkiholi",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Chikkodi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Km. Shobha Karandlaje",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bangalore North",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Km. Sudha R",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Mayiladuthurai",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Kumari Selja",
+      "state": "Haryana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Sirsa",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Md Abu Taher Khan",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Murshidabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Md. Rakibul Hussain",
+      "state": "Assam",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Dhubri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Mr Pathan Yusuf",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Baharampur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Mrs Ruchi Vira",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Moradabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Ms Iqra Choudhary",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Kairana",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Ms Kangna Ranaut",
+      "state": "Himachal Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mandi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Ms Sayani Ghosh",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Jadavpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Ms. Bansuri Swaraj",
+      "state": "Delhi",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "New Delhi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Ms. Mahua Moitra",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Krishnanagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Ms. Praniti Sushilkumar Shinde",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Solapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Ms. S Jothimani",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Karur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Prof. Angomcha Bimol Akoijam",
+      "state": "Manipur",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Inner Manipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Prof. S P Singh Baghel",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Agra",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Prof. Sougata Ray",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Dum Dum",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Prof. Varsha Eknath Gaikwad",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Mumbai North Central",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Aashtikar Patil Nagesh Bapurao",
+      "state": "Maharashtra",
+      "party": "SHSUBT",
+      "house": "LS",
+      "constituency": "Hingoli",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Abdul Rashid Sheikh",
+      "state": "Jammu and Kashmir",
+      "party": "Ind.",
+      "house": "LS",
+      "constituency": "Baramulla",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Abhay Kumar Sinha",
+      "state": "Bihar",
+      "party": "RJD",
+      "house": "LS",
+      "constituency": "Aurangabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Abhijit Gangopadhyay",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Tamluk",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Abhishek Banerjee",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Diamond Harbour",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Adhikari Deepak Dev",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Ghatal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Adhikari Soumendu",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kanthi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Aditya Yadav",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Badaun",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Afzal Ansari",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Ghazipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Aga Syed Ruhullah Mehdi",
+      "state": "Jammu and Kashmir",
+      "party": "J&KNC",
+      "house": "LS",
+      "constituency": "Srinagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ajay Bhatt",
+      "state": "Uttarakhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Nainital-Udhamsingh Nagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ajay Kumar Mandal",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Bhagalpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ajay Tamta",
+      "state": "Uttarakhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Almora",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ajendra Singh Lodhi",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Hamirpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Akhilesh Yadav",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Kannauj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Akshay Yadav",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Firozabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Alfred Kanngam S Arthur",
+      "state": "Manipur",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Outer Manipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Alok Sharma",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bhopal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Amar Sharadrao Kale",
+      "state": "Maharashtra",
+      "party": "NCPSP",
+      "house": "LS",
+      "constituency": "Wardha",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Amarsing Tisso",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Diphu",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Amit Shah",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Gandhinagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Amra Ram",
+      "state": "Rajasthan",
+      "party": "CPI(M)",
+      "house": "LS",
+      "constituency": "Sikar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Amrinder Singh Raja Warring",
+      "state": "Punjab",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Ludhiana",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Amritpal Singh",
+      "state": "Punjab",
+      "party": "Ind.",
+      "house": "LS",
+      "constituency": "Khadoor Sahib",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anand Bhadauria",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Dhaurahra",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ananta Nayak",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Keonjhar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anil Baluni",
+      "state": "Uttarakhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Garhwal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anil Firojiya",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ujjain",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anil Yeshwant Desai",
+      "state": "Maharashtra",
+      "party": "SHSUBT",
+      "house": "LS",
+      "constituency": "Mumbai South Central",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anoop Pradhan Valmiki",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Hathras",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anto Antony",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Pathanamthitta",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anup Sanjay Dhotre",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Akola",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anurag Sharma",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jhansi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anurag Singh Thakur",
+      "state": "Himachal Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Hamirpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Appalanaidu Kalisetti",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Vizianagaram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Arjun Ram Meghwal",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bikaner",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Arun Bharti",
+      "state": "Bihar",
+      "party": "LJSP(RV)",
+      "house": "LS",
+      "constituency": "Jamui",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Arun Govil",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Meerut",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Arun Kumar Sagar",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Shahjahanpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Arup Chakraborty",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Bankura",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Arvind Dharmapuri",
+      "state": "Telangana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Nizamabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Arvind Ganpat Sawant",
+      "state": "Maharashtra",
+      "party": "SHSUBT",
+      "house": "LS",
+      "constituency": "Mumbai South",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Asaduddin Owaisi",
+      "state": "Telangana",
+      "party": "AIMIM",
+      "house": "LS",
+      "constituency": "Hyderabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ashish Dubey",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jabalpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ashok Kumar Rawat",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Misrikh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ashok Kumar Yadav",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Madhubani",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Asit Kumar Mal",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Bolpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Atul Garg",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ghaziabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Avimanyu Sethi",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bhadrak",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Awadhesh Prasad",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Faizabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Azad Kirti Jha",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Bardhaman-Durgapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri B K Parthasarathi",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Hindupur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri B Y Raghavendra",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Shimoga",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Babu Singh Kushwaha",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Jaunpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Baijayant Panda",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kendrapara",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bajrang Manohar Sonwane",
+      "state": "Maharashtra",
+      "party": "NCPSP",
+      "house": "LS",
+      "constituency": "Beed",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Balabhadra Majhi",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Nabarangpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Balashowry Vallabhaneni",
+      "state": "Andhra Pradesh",
+      "party": "JSP",
+      "house": "LS",
+      "constituency": "Machilipatnam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Balram Naik Porika",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Mahabubabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Balwant Baswant Wankhade",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Amravati",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Balya Mama Suresh Gopinath Mhatre",
+      "state": "Maharashtra",
+      "party": "NCPSP",
+      "house": "LS",
+      "constituency": "Bhiwandi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bandi Sanjay Kumar",
+      "state": "Telangana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Karimnagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bapi Haldar",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Mathurapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Basavaraj Bommai",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Haveri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bastipati Nagaraju",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Kurnool",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Benny Behanan",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Chalakudy",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bhagirath Choudhary",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ajmer",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bhajan Lal Jatav",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Karauli-Dholpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bharat Singh Kushwah",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Gwalior",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bharatbhai Manubhai Sutariya",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Amreli",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bharatsinhji Shankarji Dabhi",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Patan",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bhartruhari Mahtab",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Cuttack",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bhaskar Murlidhar Bhagare",
+      "state": "Maharashtra",
+      "party": "NCPSP",
+      "house": "LS",
+      "constituency": "Dindori",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bhausaheb Rajaram Wakchaure",
+      "state": "Maharashtra",
+      "party": "SHSUBT",
+      "house": "LS",
+      "constituency": "Shirdi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bhojraj Nag",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kanker",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bhumare Sandipanrao Asaram",
+      "state": "Maharashtra",
+      "party": "SS",
+      "house": "LS",
+      "constituency": "Aurangabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bhupender Yadav",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Alwar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bibhu Prasad Tarai",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jagatsinghpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bidyut Baran Mahato",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jamshedpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Biplab Kumar Deb",
+      "state": "Tripura",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Tripura West",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bishnu Pada Ray",
+      "state": "Andaman and Nicobar Islands",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Andaman and Nicobar Islands",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Brijendra Singh Ola",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Jhunjhunu",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Brijmohan Agrawal",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Raipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Bunty Vivek Sahu",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Chhindwara",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri C N Annadurai",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Tiruvannamalai",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Captain Brijesh Chowta",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Dakshina Kannada",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Captain Viriato Fernandes",
+      "state": "Goa",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "South Goa",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chamala Kiran Kumar Reddy",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Bhongir",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chandan Chauhan",
+      "state": "Uttar Pradesh",
+      "party": "RLD",
+      "house": "LS",
+      "constituency": "Bijnor",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chandra Prakash Choudhary",
+      "state": "Jharkhand",
+      "party": "AJSU",
+      "house": "LS",
+      "constituency": "Giridih",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chandra Prakash Joshi",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Chittorgarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chandrakant Raghunath Patil",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Navsari",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chandubhai Chhaganbhai Shihora",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Surendranagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Charanjit Singh Channi",
+      "state": "Punjab",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Jalandhar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chavan Ravindra Vasantrao",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Nanded",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chavda Vinod Lakhamshi",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kachchh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chhatrapal Singh Gangwar",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bareilly",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chhotelal",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Robertsganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chintamani Maharaj",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Surguja",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chirag Paswan",
+      "state": "Bihar",
+      "party": "LJSP(RV)",
+      "house": "LS",
+      "constituency": "Hajipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Daggumalla Prasada Rao",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Chittoor",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Damodar Agrawal",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bhilwara",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Daroga Prasad Saroj",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Lalganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Darshan Singh Choudhary",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Hoshangabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Deepender Singh Hooda",
+      "state": "Haryana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Rohtak",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Devendra Singh Alias Bhole Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Akbarpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Devesh Chandra Thakur",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Sitamarhi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Devesh Shakya",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Etah",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Devusinh Chauhan",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kheda",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dhairyasheel Sambhajirao Mane",
+      "state": "Maharashtra",
+      "party": "SS",
+      "house": "LS",
+      "constituency": "Hatkanangle",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dharambir Singh",
+      "state": "Haryana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bhiwani-Mahendragarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dharmendra Pradhan",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Sambalpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dharmendra Yadav",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Azamgarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dhaval Laxmanbhai Patel",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Valsad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dileshwar Kamait",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Supaul",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dilip Saikia",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Darrang Udalguri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dinesh Chandra Yadav",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Madhepura",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dineshbhai Makwana",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ahmedabad West",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dulu Mahato",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Dhanbad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Durai Vaiko",
+      "state": "Tamil Nadu",
+      "party": "MDMK",
+      "house": "LS",
+      "constituency": "Tiruchirappalli",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Durgadas D D Uikey",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Betul",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dushyant Singh",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jhalawar-Baran",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri E T Mohammed Basheer",
+      "state": "Kerala",
+      "party": "IUML",
+      "house": "LS",
+      "constituency": "Malappuram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri E Tukaram",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Bellary",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Eatala Rajender",
+      "state": "Telangana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Malkajgiri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Eswarasamy K",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Pollachi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri G Kishan Reddy",
+      "state": "Telangana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Secunderabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri G Kumar Naik",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Raichur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri G Lakshminarayana",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Anantapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri G M Harish Balayogi",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Amalapuram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gaddigoudar Parvatagouda Chandanagouda",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bagalkot",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gajendra Singh Patel",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Khargone",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gajendra Singh Shekhawat",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jodhpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ganesh Singh",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Satna",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gaurav Gogoi",
+      "state": "Assam",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Jorhat",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Giridhari Yadav",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Banka",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Giriraj Singh",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Begusarai",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Godam Nagesh",
+      "state": "Telangana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Adilabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gopal Jee Thakur",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Darbhanga",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Govind Makthappa Karjol",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Chitradurga",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gurjeet Singh Aujla",
+      "state": "Punjab",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Amritsar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gurmeet Singh Meet Hayer",
+      "state": "Punjab",
+      "party": "AAP",
+      "house": "LS",
+      "constituency": "Sangrur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gyaneshwar Patil",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Khandwa",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri H D Kumaraswamy",
+      "state": "Karnataka",
+      "party": "JD(S)",
+      "house": "LS",
+      "constituency": "Mandya",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Hanuman Beniwal",
+      "state": "Rajasthan",
+      "party": "RLP",
+      "house": "LS",
+      "constituency": "Nagaur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Harendra Singh Malik",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Muzaffarnagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Haribhai Patel",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mahesana",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Harish Chandra Meena",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Tonk-Sawai Madhopur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Harsh Malhotra",
+      "state": "Delhi",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "East Delhi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Hasmukhbhai Somabhai Patel",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ahmedabad East",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Hibi Eden",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Ernakulam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Imran Masood",
+      "state": "Uttar Pradesh",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Saharanpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Isha Khan Choudhury",
+      "state": "West Bengal",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Maldaha Dakshin",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jagadish Chandra Barma Basunia",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Coochbehar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jagadish Shettar",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Belgaum",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jagannath Sarkar",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ranaghat",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jagdambika Pal",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Domariyaganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jai Parkash",
+      "state": "Haryana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Hisar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jai Prakash",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Hardoi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Janardan Mishra",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Rewa",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Janardan Singh Sigriwal",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Maharajganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jashubhai Bhilubhai Rathva",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Chhota Udaipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jaswantsinh Sumanbhai Bhabhor",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Dahod",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jitan Ram Manjhi",
+      "state": "Bihar",
+      "party": "HAM (S)",
+      "house": "LS",
+      "constituency": "Gaya",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jitendra Kumar Dohare",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Etawah",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jitin Prasada",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Pilibhit",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Joyanta Basumatary",
+      "state": "Assam",
+      "party": "UPPL",
+      "house": "LS",
+      "constituency": "Kokrajhar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jual Oram",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Sundargarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jugal Kishore",
+      "state": "Jammu and Kashmir",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jammu",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jyotiraditya M Scindia",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Guna",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jyotirmay Singh Mahato",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Purulia",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri K C Venugopal",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Alappuzha",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri K E Prakash",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Erode",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri K Gopinath",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Krishnagiri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri K Radhakrishnan",
+      "state": "Kerala",
+      "party": "CPI(M)",
+      "house": "LS",
+      "constituency": "Alathur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri K Rajashekar Basavaraj Hitnal",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Koppal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri K Sudhakaran",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Kannur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kali Charan Munda",
+      "state": "Jharkhand",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Khunti",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kali Charan Singh",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Chatra",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kalipada Saren Kherwal",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Jhargram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kalyan Banerjee",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Sreerampur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kamakhya Prasad Tasa",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kaziranga",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kamlesh Paswan",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bansgaon",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kanwar Singh Tanwar",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Amroha",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Karan Bhushan Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kaiserganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Karti P Chidambaram",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Sivaganga",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kartick Chandra Paul",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Raiganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kaushalendra Kumar",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Nalanda",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kesineni Sivanath",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Vijayawada",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Khagen Murmu",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Maldaha Uttar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Khalilur Rahaman",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Jangipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kinjarapu Rammohan Naidu",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Srikakulam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kiren Rijiju",
+      "state": "Arunachal Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Arunachal West",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kirti Vardhan Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Gonda",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kishori Lal",
+      "state": "Uttar Pradesh",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Amethi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kodikunnil Suresh",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Mavelikkara",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Konda Vishweshwar Reddy",
+      "state": "Telangana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Chevella",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kota Srinivasa Poojary",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Udupi Chikmagalur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kripanath Mallah",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Karimganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Krishan Pal Gurjar",
+      "state": "Haryana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Faridabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Krishna Prasad Tenneti",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Bapatla",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kuldeep Indora",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Ganganagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kunduru Raghuveer",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Nalgonda",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Lalji Verma",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Ambedkar Nagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Lavu Sri Krishna Devarayalu",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Narasaraopet",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Laxmikant Pappu Nishad",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Sant Kabir Nagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Lumbaram Choudhary",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jalore",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri M K Raghavan",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Kozhikode",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri M Mallesh Babu",
+      "state": "Karnataka",
+      "party": "JD(S)",
+      "house": "LS",
+      "constituency": "Kolar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Maddila Gurumoorthy",
+      "state": "Andhra Pradesh",
+      "party": "YSR Congress Party",
+      "house": "LS",
+      "constituency": "Tirupati",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Madhavaneni Raghunandan Rao",
+      "state": "Telangana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Medak",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Magunta Sreenivasulu Reddy",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Ongole",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mahendra Singh Solanky",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Dewas",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mahesh Kashyap",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bastar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Malaiyarasan D",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Kallakurichi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Malvinder Singh Kang",
+      "state": "Punjab",
+      "party": "AAP",
+      "house": "LS",
+      "constituency": "Anandpur Sahib",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mani A",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Dharmapuri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manickam Tagore B",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Virudhunagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manish Jaiswal",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Hazaribagh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manish Tewari",
+      "state": "Chandigarh",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Chandigarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manohar Lal",
+      "state": "Haryana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Karnal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manoj Kumar",
+      "state": "Bihar",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Sasaram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manoj Tigga",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Alipurduars",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manoj Tiwari",
+      "state": "Delhi",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "North East Delhi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mansukhbhai Dhanjibhai Vasava",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bharuch",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Matheswaran V S",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Namakkal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mian Altaf Ahmad",
+      "state": "Jammu and Kashmir",
+      "party": "J&KNC",
+      "house": "LS",
+      "constituency": "Anantnag-Rajouri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Miteshbhai Rameshbhai Patel",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Anand",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mohibbullah",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Rampur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mohite Patil Dhairyasheel Rajsinh",
+      "state": "Maharashtra",
+      "party": "NCPSP",
+      "house": "LS",
+      "constituency": "Madha",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mohmad Haneefa",
+      "state": "Ladakh",
+      "party": "Ind.",
+      "house": "LS",
+      "constituency": "Ladakh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Muhammed Hamdullah Sayeed",
+      "state": "Lakshadweep",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Lakshadweep",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mukesh Rajput",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Farrukhabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mukeshkumar Chandrakaant Dalal",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Surat",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Murari Lal Meena",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Dausa",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Murasoli S",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Thanjavur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Murlidhar Mohol",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Pune",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri N K Premachandran",
+      "state": "Kerala",
+      "party": "RSP",
+      "house": "LS",
+      "constituency": "Kollam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Naba Charan Majhi",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mayurbhanj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Nalin Soren",
+      "state": "Jharkhand",
+      "party": "JMM",
+      "house": "LS",
+      "constituency": "Dumka",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Narayan Tatu Rane",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ratnagiri-Sindhudurg",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Narayandas Ahirwar",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Jalaun",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Narendra Modi",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Varanasi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Naresh Chandra Uttam Patel",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Fatehpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Naresh Ganpat Mhaske",
+      "state": "Maharashtra",
+      "party": "SS",
+      "house": "LS",
+      "constituency": "Thane",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Navaskani K",
+      "state": "Tamil Nadu",
+      "party": "IUML",
+      "house": "LS",
+      "constituency": "Ramanathapuram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Naveen Jindal",
+      "state": "Haryana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kurukshetra",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Neeraj Maurya",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Aonla",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Nilesh Dnyandev Lanke",
+      "state": "Maharashtra",
+      "party": "NCPSP",
+      "house": "LS",
+      "constituency": "Ahmednagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Nitin Jairam Gadkari",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Nagpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Nityanand Rai",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ujiarpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Om Birla",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kota",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Omprakash Bhupalsinh Alias Pavan Rajenimbalkar",
+      "state": "Maharashtra",
+      "party": "SHSUBT",
+      "house": "LS",
+      "constituency": "Osmanabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri P C Mohan",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bangalore Central",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri P P Chaudhary",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Pali",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri P V Midhun Reddy",
+      "state": "Andhra Pradesh",
+      "party": "YSR Congress Party",
+      "house": "LS",
+      "constituency": "Rajampet",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pankaj Choudhary",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Maharajganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Parbhubhai Nagarbhai Vasava",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bardoli",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Parimal Suklabaidya",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Silchar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Parshottambhai Rupala",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Rajkot",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Partha Bhowmick",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Barrackpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Patel Umeshbhai Babubhai",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "party": "Ind.",
+      "house": "LS",
+      "constituency": "Daman and Diu",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Phani Bhusan Choudhury",
+      "state": "Assam",
+      "party": "AGP",
+      "house": "LS",
+      "constituency": "Barpeta",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Piyush Vedprakash Goyal",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mumbai North",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Prabhakar Reddy Vemireddy",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Nellore",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pradan Baruah",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Lakhimpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pradeep Kumar Singh",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Araria",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pradeep Purohit",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bargarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pralhad Joshi",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Dharwad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Prasun Banerjee",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Howrah",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pratap Chandra Sarangi",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Balasore",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Prataprao Ganpatrao Jadhav",
+      "state": "Maharashtra",
+      "party": "SS",
+      "house": "LS",
+      "constituency": "Buldhana",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Praveen Khandelwal",
+      "state": "Delhi",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Chandni Chowk",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Praveen Patel",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Phulpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pushpendra Saroj",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Kaushambi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Putta Mahesh Kumar",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Eluru",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri R K Chaudhary",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Mohanlalganj",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Radha Mohan Singh",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Purvi Champaran",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Radhakrishna",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Gulbarga",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Radheshyam Rathiya",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Raigarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rahul Gandhi",
+      "state": "Uttar Pradesh",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Rae Bareli",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rahul Kaswan",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Churu",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rahul Singh Lodhi",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Damoh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Raja A",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Nilgiris",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Raja Ram Singh",
+      "state": "Bihar",
+      "party": "CPI(ML)(L)",
+      "house": "LS",
+      "constituency": "Karakat",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajabhau Parag Prakash Waje",
+      "state": "Maharashtra",
+      "party": "SHSUBT",
+      "house": "LS",
+      "constituency": "Nashik",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajeev Rai",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Ghosi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajesh Naranbhai Chudasama",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Junagadh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajesh Ranjan",
+      "state": "Bihar",
+      "party": "Ind.",
+      "house": "LS",
+      "constituency": "Purnia",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajesh Verma",
+      "state": "Bihar",
+      "party": "LJSP(RV)",
+      "house": "LS",
+      "constituency": "Khagaria",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajiv Pratap Rudy",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Saran",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajiv Ranjan Singh",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Munger",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajkumar Chahar",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Fatehpur Sikri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajkumar Roat",
+      "state": "Rajasthan",
+      "party": "BAP",
+      "house": "LS",
+      "constituency": "Banswara",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajmohan Unnithan",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Kasaragod",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajnath Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Lucknow",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajpalsinh Mahendrasinh Jadav",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Panchmahal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Raju Bista",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Darjeeling",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rakesh Rathor",
+      "state": "Uttar Pradesh",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Sitapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ram Prasad Chaudhary",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Basti",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ram Shiromani Verma",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Shrawasti",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramasahayam Raghuram Reddy",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Khammam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramashankar Vidharthi Rajbhar",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Salempur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rambhual Nishad",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Sultanpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramesh Awasthi",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kanpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramesh Chandappa Jigajinagi",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bijapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramprit Mandal",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Jhanjharpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramvir Singh Bidhuri",
+      "state": "Delhi",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "South Delhi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ranjit Dutta",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Sonitpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rao Inderjit Singh",
+      "state": "Haryana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Gurgaon",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rao Rajendra Singh",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jaipur Rural",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ravi Shankar Prasad",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Patna Sahib",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ravindra Dattaram Waikar",
+      "state": "Maharashtra",
+      "party": "SS",
+      "house": "LS",
+      "constituency": "Mumbai North West",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ravindra Shukla Alias Ravi Kishan",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Gorakhpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Richard Vanlalhmangaiha",
+      "state": "Mizoram",
+      "party": "ZPM",
+      "house": "LS",
+      "constituency": "Mizoram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Robert Bruce C",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Tirunelveli",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rodmal Nagar",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Rajgarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rudra Narayan Pany",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Dhenkanal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri S Supongmeren Jamir",
+      "state": "Nagaland",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Nagaland",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri S Venkatesan",
+      "state": "Tamil Nadu",
+      "party": "CPI(M)",
+      "house": "LS",
+      "constituency": "Madurai",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sachithanantham R",
+      "state": "Tamil Nadu",
+      "party": "CPI(M)",
+      "house": "LS",
+      "constituency": "Dindigul",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sagar Eshwar Khandre",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Bidar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Saleng A Sangma",
+      "state": "Meghalaya",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Tura",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanatan Pandey",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Ballia",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Dina Patil",
+      "state": "Maharashtra",
+      "party": "SHSUBT",
+      "house": "LS",
+      "constituency": "Mumbai North East",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Haribhau Jadhav",
+      "state": "Maharashtra",
+      "party": "SHSUBT",
+      "house": "LS",
+      "constituency": "Parbhani",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Seth",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ranchi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Uttamrao Deshmukh",
+      "state": "Maharashtra",
+      "party": "SHSUBT",
+      "house": "LS",
+      "constituency": "Yavatmal-Washim",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Santosh Pandey",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Rajnandgaon",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Saptagiri Sankar Ulaka",
+      "state": "Odisha",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Koraput",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sarabjeet Singh Khalsa",
+      "state": "Punjab",
+      "party": "Ind.",
+      "house": "LS",
+      "constituency": "Faridkot",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sarbananda Sonowal",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Dibrugarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sasikanth Senthil",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Tiruvallur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Satish Kumar Gautam",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Aligarh",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Satpal Brahamchari",
+      "state": "Haryana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Sonipat",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Saumitra Khan",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bishnupur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Selvaganapathi T.M.",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Salem",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Selvam G",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Kancheepuram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shafi Parambil",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Vadakara",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shahu Shahaji Chhatrapati",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Kolhapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shankar Lalwani",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Indore",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shantanu Thakur",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bangaon",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shashank Mani",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Deoria",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shatrughan Prasad Sinha",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Asansol",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sher Singh Ghubaya",
+      "state": "Punjab",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Firozpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shivmangal Singh Tomar",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Morena",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shivraj Singh Chouhan",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Vidisha",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shreyas M Patel",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Hassan",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shripad Yesso Naik",
+      "state": "Goa",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "North Goa",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shrirang Appa Chandu Barne",
+      "state": "Maharashtra",
+      "party": "SS",
+      "house": "LS",
+      "constituency": "Maval",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shyamkumar Daulat Barve",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Ramtek",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sribharat Mathukumilli",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "LS",
+      "constituency": "Visakhapatnam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Srinivasa Varma B J P Varma Bhupathiraju",
+      "state": "Andhra Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Narsapuram",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Subbarayan K",
+      "state": "Tamil Nadu",
+      "party": "CPI",
+      "house": "LS",
+      "constituency": "Tiruppur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sudama Prasad",
+      "state": "Bihar",
+      "party": "CPI(ML)(L)",
+      "house": "LS",
+      "constituency": "Arrah",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sudhakar Singh",
+      "state": "Bihar",
+      "party": "RJD",
+      "house": "LS",
+      "constituency": "Buxar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sudheer Gupta",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mandsour",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sudip Bandyopadhyay",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Kolkata Uttar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sukanta Kumar Panigrahi",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kandhamal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sukhdeo Bhagat",
+      "state": "Jharkhand",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Lohardaga",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sukhjinder Singh Randhawa",
+      "state": "Punjab",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Gurdaspur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sunil Bose",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Chamarajanagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sunil Kumar",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Valmiki Nagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Surendra Prasad Yadav",
+      "state": "Bihar",
+      "party": "RJD",
+      "house": "LS",
+      "constituency": "Jahanabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Suresh Gopi",
+      "state": "Kerala",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Thrissur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Suresh Kumar Kashyap",
+      "state": "Himachal Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Shimla",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Suresh Kumar Shetkar",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Zahirabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri T R Baalu",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Sriperumbudur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tangella Uday Srinivas",
+      "state": "Andhra Pradesh",
+      "party": "JSP",
+      "house": "LS",
+      "constituency": "Kakinada",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tanuj Punia",
+      "state": "Uttar Pradesh",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Barabanki",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tapir Gao",
+      "state": "Arunachal Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Arunachal East",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tariq Anwar",
+      "state": "Bihar",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Katihar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tatkare Sunil Dattatrey",
+      "state": "Maharashtra",
+      "party": "NCP",
+      "house": "LS",
+      "constituency": "Raigad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tejasvi Surya",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bangalore South",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tharaniventhan M S",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Arani",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tokhan Sahu",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bilaspur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Trivendra Singh Rawat",
+      "state": "Uttarakhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Hardwar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ujjwal Raman Singh",
+      "state": "Uttar Pradesh",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Allahabad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ummeda Ram Beniwal",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Barmer",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Utkarsh Verma Madhur",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Kheri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri V K Sreekandan",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Palakkad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri V Somanna",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Tumkur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vamsi Krishna Gaddam",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Peddapalle",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Varun Chaudhry",
+      "state": "Haryana",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Ambala",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ve Vaithilingam",
+      "state": "Puducherry",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Puducherry",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vijay Baghel",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Durg",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vijay Kumar Dubey",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kushi Nagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vijay Kumar Hansdak",
+      "state": "Jharkhand",
+      "party": "JMM",
+      "house": "LS",
+      "constituency": "Rajmahal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vijayakumar Alias Vijay Vasanth",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Kanniyakumari",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Virendra Singh",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Chandauli",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vishaldada Prakashbapu Patil",
+      "state": "Maharashtra",
+      "party": "Ind.",
+      "house": "LS",
+      "constituency": "Sangli",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vishnu Datt Sharma",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Khajuraho",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vishnu Dayal Ram",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Palamu",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vishweshwar Hegde Kageri",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Uttara Kannada",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vivek Thakur",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Nawada",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Y S Avinash Reddy",
+      "state": "Andhra Pradesh",
+      "party": "YSR Congress Party",
+      "house": "LS",
+      "constituency": "Kadapa",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Yaduveer Wadiyar",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mysore",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Yogender Chandolia",
+      "state": "Delhi",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "North West Delhi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Zia Ur Rehman",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Sambhal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Anita Nagarsingh Chouhan",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Ratlam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Anita Subhadarshini",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Aska",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Annpurna Devi",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kodarma",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Anupriya Patel",
+      "state": "Uttar Pradesh",
+      "party": "Apna Dal (S)",
+      "house": "LS",
+      "constituency": "Mirzapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Aparajita Sarangi",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bhubaneswar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Bag Mitali",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Arambag",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Bharti Pardhi",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Balaghat",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Bijuli Kalita Medhi",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Guwahati",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. D K Aruna",
+      "state": "Telangana",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mahbubnagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Delkar Kalaben Mohanbhai",
+      "state": "Dadra and Nagar Haveli and Daman and Diu",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Dadra and Nagar Haveli",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Dhanorkar Pratibha Suresh",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Chandrapur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Dimple Yadav",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Mainpuri",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Geniben Nagaji Thakor",
+      "state": "Gujarat",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Banaskantha",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Harsimrat Kaur Badal",
+      "state": "Punjab",
+      "party": "SAD",
+      "house": "LS",
+      "constituency": "Bathinda",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Hema Malini",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mathura",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Himadri Singh",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Shahdol",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Joba Majhi",
+      "state": "Jharkhand",
+      "party": "JMM",
+      "house": "LS",
+      "constituency": "Singhbhum",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. June Maliah",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Medinipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Jyotsna Charandas Mahant",
+      "state": "Chhattisgarh",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Korba",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Kamaljeet Sehrawat",
+      "state": "Delhi",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "West Delhi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Kamlesh Jangde",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Janjgir-Champa",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Kanimozhi Karunanidhi",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Thoothukkudi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Krishna Devi Shivshankar Patel",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "LS",
+      "constituency": "Banda",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Kriti Devi Debbarman",
+      "state": "Tripura",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Tripura East",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Lovely Anand",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Sheohar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Mahima Kumari Mewar",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Rajsamand",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Mala Rajya Laxmi Shah",
+      "state": "Uttarakhand",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Tehri Garhwal",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Mala Roy",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Kolkata Dakshin",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Malvika Devi",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Kalahandi",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Manju Sharma",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jaipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Misha Bharti",
+      "state": "Bihar",
+      "party": "RJD",
+      "house": "LS",
+      "constituency": "Pataliputra",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Nimuben Jayantibhai Bambhaniya",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bhavnagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Poonamben Hematbhai Maadam",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jamnagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Pratima Mondal",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Jaynagar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Priyanka Gandhi Vadra",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Wayanad",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Rachna Banerjee",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Hooghly",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Raksha Nikhil Khadse",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Raver",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Roopkumari Choudhary",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Mahasamund",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sajda Ahmed",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Uluberia",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sandhya Ray",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bhind",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sangeeta Kumari Singh Deo",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Bolangir",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sanjna Jatav",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "LS",
+      "constituency": "Bharatpur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Satabdi Roy",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "LS",
+      "constituency": "Birbhum",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Savitri Thakur",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Dhar",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Shambhavi",
+      "state": "Bihar",
+      "party": "LJSP(RV)",
+      "house": "LS",
+      "constituency": "Samastipur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Shobhanaben Mahendrasinh Baraiya",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Sabarkantha",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Smita Uday Wagh",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "LS",
+      "constituency": "Jalgaon",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Supriya Sule",
+      "state": "Maharashtra",
+      "party": "NCPSP",
+      "house": "LS",
+      "constituency": "Baramati",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Veena Devi",
+      "state": "Bihar",
+      "party": "LJSP(RV)",
+      "house": "LS",
+      "constituency": "Vaishali",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Vijaylakshmi Devi",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "LS",
+      "constituency": "Siwan",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Thiru Arun Nehru",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Perambalur",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Thiru D M Kathir Anand",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Vellore",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Thiru Dayanidhi Maran",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Chennai Central",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Thiru Dr. S Jagathratchakan",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Arakkonam",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Thiru Thanga Tamilselvan",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "LS",
+      "constituency": "Theni",
+      "source": "https://sansad.in/ls/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Abhishek Manu Singhvi",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Ajeet Madhavrao Gopchade",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Anbumani Ramadoss",
+      "state": "Tamil Nadu",
+      "party": "PMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Anil Sukhdeorao Bonde",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Ashok Kumar Mittal",
+      "state": "Punjab",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Bhim Singh",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Dharmasthala Veerendra Heggade",
+      "state": "Nominated",
+      "party": "NOM.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Dharmshila Gupta",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Dinesh Sharma",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Faiyaz Ahmad",
+      "state": "Bihar",
+      "party": "RJD",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. John Brittas",
+      "state": "Kerala",
+      "party": "CPI(M)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Jyoti Nagnath Waghmare",
+      "state": "Maharashtra",
+      "party": "SS",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. K. Laxman",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Kalpana Saini",
+      "state": "Uttarakhand",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Kavita Patidar",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. L. Murugan",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Laxmikant Bajpayee",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. M. Dhanapal",
+      "state": "Tamil Nadu",
+      "party": "AIADMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. M. Thambi Durai",
+      "state": "Tamil Nadu",
+      "party": "AIADMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Medha Vishram Kulkarni",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Meenakshi Jain",
+      "state": "Nominated",
+      "party": "NOM.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Menaka Guruswamy",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Parmar Jashvantsinh Salamsinh",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Radha Mohan Das Agrawal",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sandeep Kumar Pathak",
+      "state": "Punjab",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sangeeta Balwant",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Santrupt Misra",
+      "state": "Odisha",
+      "party": "BJD",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sarfraz Ahmad",
+      "state": "Jharkhand",
+      "party": "JMM",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sasmit Patra",
+      "state": "Odisha",
+      "party": "BJD",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sikander Kumar",
+      "state": "Himachal Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sudhanshu Trivedi",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Sumer Singh Solanki",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Syed Naseer Hussain",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. V. Sivadasan",
+      "state": "Kerala",
+      "party": "CPI(M)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Vikramjit Singh Sahney",
+      "state": "Punjab",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Dr. Wanweiroy Kharlukhi",
+      "state": "Meghalaya",
+      "party": "NPP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Ms. Dola Sen",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Ms. Swati Maliwal",
+      "state": "National Capital Territory of Delhi",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Prof. Manoj Kumar Jha",
+      "state": "Bihar",
+      "party": "RJD",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Prof. Ram Gopal Yadav",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri A. A. Rahim",
+      "state": "Kerala",
+      "party": "CPI(M)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Abdul Wahab",
+      "state": "Kerala",
+      "party": "IUML",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Aditya Prasad",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ajay Makan",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Akhilesh Prasad Singh",
+      "state": "Bihar",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Amar Pal Maurya",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anil Kumar Yadav Mandadi",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Anurag Sharma",
+      "state": "Himachal Pradesh",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Arun Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ashok Singh",
+      "state": "Madhya Pradesh",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ashokrao Shankarrao Chavan",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ashwini Vaishnaw",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ayodhya Rami Reddy Alla",
+      "state": "Andhra Pradesh",
+      "party": "YSRCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri B. Parthasaradhi Reddy",
+      "state": "Telangana",
+      "party": "BRS",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri B.L. Verma",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Babubhai Jesangbhai Desai",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Babul Supriya Baral",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Baburam Nishad",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Balyogi Umeshnath",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Banshilal Gurjar",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Birendra Prasad Baishya",
+      "state": "Assam",
+      "party": "AGP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Biswajit Sinha (Rahul Sinha)",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Brij Lal",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri C. Sadanandan Master",
+      "state": "Nominated",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chandrakant Damodar Handore",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chowdry Mohammad Ramzan",
+      "state": "Jammu and Kashmir",
+      "party": "J&KNC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Christopher Manickam",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Chunnilal Garasiya",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Constandine Ravindran",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Damodar Rao Divakonda",
+      "state": "Telangana",
+      "party": "BRS",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Debashish Samantaray",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Deepak Prakash",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Derek O' Brien",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Devendra Pratap Singh",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dhananjay Bhimrao Mahadik",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Digvijaya Singh",
+      "state": "Madhya Pradesh",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dilip Kumar Ray",
+      "state": "Odisha",
+      "party": "IND.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Dorjee Tshering Lepcha",
+      "state": "Sikkim",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri G.C. Chandrashekhar",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri George Kurian",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ghanshyam Tiwari",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Golla Baburao",
+      "state": "Andhra Pradesh",
+      "party": "YSRCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Govindbhai Laljibhai Dholakia",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gulam Ali",
+      "state": "Nominated",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Gurwinder Singh Oberoi",
+      "state": "Jammu and Kashmir",
+      "party": "J&KNC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri H.D. Devegowda",
+      "state": "Karnataka",
+      "party": "JD(S)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Harbhajan Singh",
+      "state": "Punjab",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Hardeep Singh Puri",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Haris Beeran",
+      "state": "Kerala",
+      "party": "IUML",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Harivansh",
+      "state": "Nominated",
+      "party": "NOM.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Harsh Mahajan",
+      "state": "Himachal Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Harsh Vardhan Shringla",
+      "state": "Nominated",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri I.S. Inbadurai",
+      "state": "Tamil Nadu",
+      "party": "AIADMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ilaiyaraaja",
+      "state": "Nominated",
+      "party": "NOM.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Imran Pratapgarhi",
+      "state": "Maharashtra",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Iranna Kadadi",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jagat Prakash Nadda",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jaggesh",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jairam Ramesh",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Javed Ali Khan",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jayant Chaudhary",
+      "state": "Uttar Pradesh",
+      "party": "RLD",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jogen Mohan",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Jose K. Mani",
+      "state": "Kerala",
+      "party": "KC(M)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri K. Vanlalvena",
+      "state": "Mizoram",
+      "party": "MNF",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri K.R.N. Rajeshkumar",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kamal Haasan",
+      "state": "Tamil Nadu",
+      "party": "MNM",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kanad Purkayastha",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kapil Sibal",
+      "state": "Uttar Pradesh",
+      "party": "IND.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Karamvir Singh Boudh",
+      "state": "Haryana",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kartikeya Sharma",
+      "state": "Haryana",
+      "party": "IND.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Kesridevsinh Jhala",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Khiru Mahto",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri L. K. Sudhish",
+      "state": "Tamil Nadu",
+      "party": "DMDK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Lahar Singh Siroya",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Madan Rathore",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Maharaja Sanajaoba Leishemba",
+      "state": "Manipur",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mahendra Bhatt",
+      "state": "Uttarakhand",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mallikarjun Kharge",
+      "state": "Karnataka",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manan Kumar Mishra",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manas Ranjan Mangaraj",
+      "state": "Odisha",
+      "party": "BJD",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Manmohan Samal",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Masthan Rao Yadav Beedha",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mayankkumar Nayak",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Meda Raghunadha Reddy",
+      "state": "Andhra Pradesh",
+      "party": "YSRCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Milind Murli Deora",
+      "state": "Maharashtra",
+      "party": "SS",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mithlesh Kumar",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mohammed Nadimul Haque",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mokariya Rambhai",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Mukul Balkrishna Wasnik",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Nabam Rebia",
+      "state": "Arunachal Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Nagendra Ray",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Narain Dass Gupta",
+      "state": "National Capital Territory of Delhi",
+      "party": "AAP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Narayana Koragappa",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Narayanasa K. Bhandage",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Naresh Bansal",
+      "state": "Uttarakhand",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Narhari Amin",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Naveen Jain",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Neeraj Dangi",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Neeraj Shekhar",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Nitin Laxmanrao Jadhav Patil",
+      "state": "Maharashtra",
+      "party": "NCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Nitin Nabin",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Nitish Kumar",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri P. Chidambaram",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri P. P. Suneer",
+      "state": "Kerala",
+      "party": "CPI",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri P. Wilson",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pabitra Margherita",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Paka Venkata Satyanarayana",
+      "state": "Andhra Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Parimal Nathwani",
+      "state": "Andhra Pradesh",
+      "party": "YSRCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Parth Ajit Pawar",
+      "state": "Maharashtra",
+      "party": "NCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pradip Kumar Varma",
+      "state": "Jharkhand",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Praful Patel",
+      "state": "Maharashtra",
+      "party": "NCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pramod Boro",
+      "state": "Assam",
+      "party": "UPP(L)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Pramod Tiwari",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Praveen Chakravarthy",
+      "state": "Tamil Nadu",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri R. Dharmar",
+      "state": "Tamil Nadu",
+      "party": "AIADMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri R. Girirajan",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Raghav Chadha",
+      "state": "Punjab",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajeev Kumar",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajeev Shukla",
+      "state": "Chhattisgarh",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajendra Gehlot",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajendra Hiralal Jain",
+      "state": "Maharashtra",
+      "party": "NCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajib Bhattacharjee",
+      "state": "Tripura",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rajinder Gupta",
+      "state": "Punjab",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ram Nath Thakur",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramdas Bandu Athawale",
+      "state": "Maharashtra",
+      "party": "RPI (ATWL)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramji",
+      "state": "Uttar Pradesh",
+      "party": "BSP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramji Lal Suman",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ramrao Sakharam Wadkute",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Randeep Singh Surjewala",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ratanjit Pratap Narain Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ravi Chandra Vaddiraju",
+      "state": "Telangana",
+      "party": "BRS",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ravneet Singh",
+      "state": "Rajasthan",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Rwngwra Narzary",
+      "state": "Assam",
+      "party": "UPP(L)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ryaga Krishnaiah",
+      "state": "Andhra Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri S Niranjan Reddy",
+      "state": "Andhra Pradesh",
+      "party": "YSRCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri S. Jaishankar",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri S. Kalyanasundaram",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri S. Selvaganabathy",
+      "state": "Puducherry",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri S.R. Sivalingam",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sadanand Mhalu Shet Tanavade",
+      "state": "Goa",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sajjad Ahmad Kichloo",
+      "state": "Jammu and Kashmir",
+      "party": "J&KNC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Samik Bhattacharya",
+      "state": "West Bengal",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Samirul Islam",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sana Sathish Babu",
+      "state": "Andhra Pradesh",
+      "party": "TDP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sandosh Kumar P",
+      "state": "Kerala",
+      "party": "CPI",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Bhatia",
+      "state": "Haryana",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Kumar Jha",
+      "state": "Bihar",
+      "party": "JD(U)",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Raut",
+      "state": "Maharashtra",
+      "party": "SS-UBT",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Seth",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Singh",
+      "state": "National Capital Territory of Delhi",
+      "party": "AAP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sanjay Yadav",
+      "state": "Bihar",
+      "party": "RJD",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sant Balbir Singh",
+      "state": "Punjab",
+      "party": "AAP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sat Paul Sharma",
+      "state": "Jammu and Kashmir",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Satish Chandra Dubey",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Satnam Singh Sandhu",
+      "state": "Nominated",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shaktisinh Gohil",
+      "state": "Gujarat",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shambhu Sharan Patel",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sharadchandra Pawar",
+      "state": "Maharashtra",
+      "party": "NCP-SCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Shivesh Kumar",
+      "state": "Bihar",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Subhas Chandra Bose Pilli",
+      "state": "Andhra Pradesh",
+      "party": "YSRCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Subhash Barala",
+      "state": "Haryana",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Subhasish Khuntia",
+      "state": "Odisha",
+      "party": "BJD",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Sujeet Kumar",
+      "state": "Odisha",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Surendra Singh Nagar",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tejveer Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Terash Gowalla",
+      "state": "Assam",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Tiruchi Siva",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Ujjwal Deorao Nikam",
+      "state": "Nominated",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Upendra Kushwaha",
+      "state": "Bihar",
+      "party": "RLM",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri V. Vijayendra Prasad",
+      "state": "Nominated",
+      "party": "NOM.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vem Narendar Reddy",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vinod Shridhar Tawde",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Vivek K. Tankha",
+      "state": "Madhya Pradesh",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Shri Yerram Venkata Subba Reddy",
+      "state": "Andhra Pradesh",
+      "party": "YSRCP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Darshana Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Geeta alias Chandraprabha",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Jaya Amitabh Bachchan",
+      "state": "Uttar Pradesh",
+      "party": "SP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Jebi Mather Hisham",
+      "state": "Kerala",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Laxmi Verma",
+      "state": "Chhattisgarh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Mahua Maji",
+      "state": "Jharkhand",
+      "party": "JMM",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Mamata Thakur",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Maya Chintaman Ivnate",
+      "state": "Maharashtra",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Maya Naroliya",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Nirmala Sitharaman",
+      "state": "Karnataka",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. P. T. Usha",
+      "state": "Nominated",
+      "party": "NOM.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Phulo Devi Netam",
+      "state": "Chhattisgarh",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Rajathi",
+      "state": "Tamil Nadu",
+      "party": "DMK",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Ramilaben Becharbhai Bara",
+      "state": "Gujarat",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Ranjeet Ranjan",
+      "state": "Chhattisgarh",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Rekha Sharma",
+      "state": "Haryana",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Renuka Chowdhury",
+      "state": "Telangana",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Rukmini Mallik",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. S. Phangnon Konyak",
+      "state": "Nagaland",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sadhna Singh",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sagarika Ghose",
+      "state": "West Bengal",
+      "party": "AITC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sangeeta Yadav",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Seema Dwivedi",
+      "state": "Uttar Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sonia Gandhi",
+      "state": "Rajasthan",
+      "party": "INC",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sudha Murty",
+      "state": "Nominated",
+      "party": "NOM.",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sulata Deo",
+      "state": "Odisha",
+      "party": "BJD",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    },
+    {
+      "name": "Smt. Sumitra Balmik",
+      "state": "Madhya Pradesh",
+      "party": "BJP",
+      "house": "RS",
+      "constituency": "",
+      "source": "https://sansad.in/rs/members",
+      "emails": []
+    }
+  ]
 }
