@@ -7033,7 +7033,7 @@
   "updated": "2026-12-04",
   "complete": false,
   "source": "RTI Wiki — righttoinformation.wiki (CC BY 4.0); import date, not independent membership verification",
-  "upstream_commit": "410d171b591fe26a80b328c2f34ce30e535bffb1",
+  "upstream_commit": "5c572f10edf060f3fffbd4815dae7be86d7c1172",
   "upstream_sha256": "c7daf80d39c314b8133f880e9f6c129fefc8747612ebcf3224caa23062d95f20",
   "membership_independently_verified": false
 }
